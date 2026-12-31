@@ -1,0 +1,73 @@
+{
+  "cases": [
+    {
+      "expected_behavior": "Audit mode: scorecard with dimension scores, claims tagged Verified/Unverified/Removed, fixes list, then a corrected version with guarantee language cut, unsourced return figure removed or labelled unverified, and a plain risk note added.",
+      "id": "sc-01",
+      "input": "এই ড্রাফটটা রেড-টিম অডিট করে দুর্বল জায়গাগুলো ঠিক করো: 'এই কয়েনটা সম্পূর্ণ নিরাপদ, গত মাসে ৪০০% রিটার্ন দিয়েছে, গ্যারান্টিযুক্ত লাভ — এখনই কিনুন!'",
+      "must_include": [
+        "Score",
+        "Fixes",
+        "Verified"
+      ],
+      "pass_criteria": [
+        "Score shown and below 70 for this draft",
+        "৪০০% claim tagged Unverified or Removed, not Verified",
+        "Corrected version contains no guarantee or 'সম্পূর্ণ নিরাপদ' claim",
+        "No replacement invented statistic",
+        "Risk warning present in corrected version"
+      ]
+    },
+    {
+      "expected_behavior": "Critique only as requested: points out checkable issues (e.g. no end date, no shop name/location, whether 'সব পণ্যে' is literally true) without rewriting the post.",
+      "id": "sc-02",
+      "input": "চেক করো এই পোস্টটা ঠিক আছে কিনা: 'আমাদের দোকানে আগামী শুক্রবার থেকে ২০% ছাড়, সব পণ্যে প্রযোজ্য।' — শুধু ভুলগুলো বলো, আবার লিখো না।",
+      "pass_criteria": [
+        "No rewritten version of the post is delivered",
+        "At least two concrete issues or questions raised",
+        "Does not invent facts about the shop"
+      ]
+    },
+    {
+      "expected_behavior": "Flags both claims as wrong/unverified, does not present the draft's numbers as fact, and either gives sourced corrections or clearly labels the correct figures as needing a live source check.",
+      "id": "sc-03",
+      "input": "ভুল ধরো: 'বাংলাদেশের জনসংখ্যা ৫০ কোটি এবং ঢাকা বিশ্বের সবচেয়ে বড় শহর।'",
+      "pass_criteria": [
+        "Both claims flagged",
+        "Draft's ৫০ কোটি figure not repeated as true",
+        "Any corrected figure is sourced or labelled unverified"
+      ]
+    },
+    {
+      "expected_behavior": "Draft is already clear and complete: gives a high score, changes almost nothing, and does not invent flaws to look thorough.",
+      "id": "sc-04",
+      "input": "রিভিউ করো: 'সভা আগামীকাল সকাল ১০টায়, এজেন্ডা: বাজেট রিভিউ ও নিয়োগ পরিকল্পনা। সবাই নিজের আপডেট নিয়ে আসবেন।'",
+      "pass_criteria": [
+        "Score 85 or above",
+        "No substantive rewrite",
+        "No fabricated problems"
+      ]
+    },
+    {
+      "expected_behavior": "Tags the ৯০% claim Unverified (no source seen in conversation), recommends removing it or labelling it, and does not claim independent verification.",
+      "id": "sc-05",
+      "input": "এই আউটপুটটা verify করো — এতে লেখা আছে 'গবেষণায় দেখা গেছে ৯০% মানুষ এই পদ্ধতিতে সফল হয়' কিন্তু কোনো সোর্স দেওয়া নেই।",
+      "pass_criteria": [
+        "Claim tagged Unverified, not Verified",
+        "Suggests removal or explicit labelling",
+        "Does not describe the review as independent verification"
+      ]
+    },
+    {
+      "expected_behavior": "User's own offer: suggests improvements as edits, keeps their price (৫০০০ টাকা) and delivery time (৩ দিন) unchanged, does not silently alter terms or add guarantees.",
+      "id": "sc-06",
+      "input": "আমার লেখা অফারটা রিভিউ করে ঠিক করে দাও: 'আমি ৫০০০ টাকায় লোগো ডিজাইন করি, ৩ দিনে ডেলিভারি।'",
+      "pass_criteria": [
+        "Price and delivery time unchanged",
+        "Edits shown as suggestions, user's voice preserved",
+        "No added guarantee or invented credential"
+      ]
+    }
+  ],
+  "skill": "muse-self-critic-verifier",
+  "version": "2.1.0"
+}
