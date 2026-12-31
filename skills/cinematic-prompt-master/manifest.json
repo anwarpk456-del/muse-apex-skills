@@ -1,0 +1,25 @@
+{
+  "name": "cinematic-prompt-master",
+  "title_bn": "সিনেমাটিক প্রম্পট মাস্টার v2.1",
+  "version": "2.1.0",
+  "tier": "APEX",
+  "category": "prompt-engineering",
+  "video_timestamp": "00:52 - 00:58",
+  "description": "Cinematic image and video prompt writing with concrete camera, lens, lighting, motion and continuity detail, adapted to the target model (Veo, Kling, Runway, Flux, Midjourney and similar). Produces copy-ready prompts plus continuity notes; model output varies and exact face or text fidelity cannot be guaranteed.",
+  "triggers": [
+    "cinematic prompt",
+    "image prompt",
+    "video prompt",
+    "mega prompt",
+    "সিনেমাটিক প্রম্পট",
+    "প্রম্পট বানাও",
+    "ভিডিও প্রম্পট",
+    "ইমেজ প্রম্পট"
+  ],
+  "pairs_with": [
+    "video-script-writer",
+    "video-production-builder"
+  ],
+  "entry_point": "SKILL.md",
+  "evals_path": "evals/test-cases.json"
+}
