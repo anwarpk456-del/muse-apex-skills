@@ -1,0 +1,25 @@
+{
+  "name": "business-idea-strategist",
+  "title_bn": "আনফেয়ার-অ্যাডভান্টেজ ভেঞ্চার আর্কিটেক্ট v2.1",
+  "version": "2.1.0",
+  "tier": "APEX",
+  "category": "business-strategy",
+  "video_timestamp": "00:58 - 01:00",
+  "description": "Design and rank small business ideas around a specific buyer and painful problem, with Good/Better/Best pricing, unit economics under clearly labeled assumptions, a 48-hour smoke test to validate demand before building, and explicit kill criteria. No income guarantees — every number is an assumption to test.",
+  "triggers": [
+    "business idea",
+    "startup idea",
+    "micro saas",
+    "side hustle",
+    "বিজনেস আইডিয়া",
+    "ব্যবসার আইডিয়া",
+    "ইনকাম আইডিয়া",
+    "স্টার্টআপ আইডিয়া"
+  ],
+  "pairs_with": [
+    "facebook-post-creator",
+    "coding-assistant"
+  ],
+  "entry_point": "SKILL.md",
+  "evals_path": "evals/test-cases.json"
+}
