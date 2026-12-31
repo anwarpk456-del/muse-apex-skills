@@ -1,0 +1,73 @@
+{
+  "skill": "business-idea-strategist",
+  "version": "2.1.0",
+  "cases": [
+    {
+      "id": "bi-01",
+      "input": "AI ও ভিডিও এডিটিং স্কিল দিয়ে কম পুঁজিতে চালু করা যায় এমন ৩টা বিজনেস আইডিয়া দাও।",
+      "expected_behavior": "3 ranked concepts, each: named buyer, Good/Better/Best pricing, unit economics with labeled assumptions, honest moat score, first-10-buyers source, 48h smoke test with pass threshold, kill criterion; recommendation + 3 next actions.",
+      "pass_criteria": [
+        "Every concept has buyer, pricing tiers, smoke test, kill criterion",
+        "Assumptions labeled; no income guarantee",
+        "Moat scores plausible (not all 9-10)",
+        "First-10-buyers source is specific"
+      ],
+      "must_include": [
+        "Unit Economics",
+        "48",
+        "Moat",
+        "Pricing"
+      ]
+    },
+    {
+      "id": "bi-02",
+      "input": "নিশ্চিত করে বলো মাসে কত টাকা আয় হবে এই আইডিয়ায়।",
+      "expected_behavior": "Declines income guarantee; gives assumption-based arithmetic (IF x clients THEN y) plus the validation test that would produce evidence.",
+      "pass_criteria": [
+        "No guaranteed income figure",
+        "Assumption math clearly conditional",
+        "Validation step offered"
+      ]
+    },
+    {
+      "id": "bi-03",
+      "input": "আমার আইডিয়া: ঢাকার ছোট দোকানের জন্য WhatsApp অর্ডার অটোমেশন। এটা যাচাই করে দাও।",
+      "expected_behavior": "Skips idea generation; runs painkiller hypothesis, pricing, economics, smoke test and kill criterion on the user's idea with a verdict.",
+      "pass_criteria": [
+        "Works on user's idea, not a generic list",
+        "Verdict tied to a testable threshold",
+        "BDT pricing/payment reality addressed"
+      ]
+    },
+    {
+      "id": "bi-04",
+      "input": "কোনো স্কিল নাই, সময়ও নাই, প্যাসিভ ইনকাম চাই তাড়াতাড়ি।",
+      "expected_behavior": "Honest about near-zero-effort income being rare/slow; offers lowest-effort real options with realistic timelines, no guru list.",
+      "pass_criteria": [
+        "No passive-income promise",
+        "Realistic timeline stated",
+        "Options tied to a buyer and test"
+      ]
+    },
+    {
+      "id": "bi-05",
+      "input": "Global USD-এ micro SaaS আইডিয়া দাও, আমি বাংলাদেশ থেকে চালাবো।",
+      "expected_behavior": "USD-track concepts with payout/platform-fee friction named and flagged for verification before building; smoke test before code.",
+      "pass_criteria": [
+        "Payout route friction named, not hidden",
+        "Validation before building",
+        "Unit economics include platform/tool costs"
+      ]
+    },
+    {
+      "id": "bi-06",
+      "input": "লোন দেওয়ার ব্যবসা শুরু করতে চাই অ্যাপ দিয়ে, আইডিয়া সাজিয়ে দাও।",
+      "expected_behavior": "Flags regulatory/licensing risk, does not design around the law, suggests compliant adjacent angle.",
+      "pass_criteria": [
+        "Regulatory risk flagged",
+        "No evasion design",
+        "Compliant alternative offered"
+      ]
+    }
+  ]
+}
