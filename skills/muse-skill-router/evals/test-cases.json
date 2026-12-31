@@ -1,0 +1,74 @@
+{
+  "cases": [
+    {
+      "expected_behavior": "Routes research first (web3-research-scam-guard), then video plan (video-production-builder) and Facebook post (facebook-post-creator) as independent steps from the same verified brief, then a muse-self-critic-verifier gate. Shows a one-line pipeline tag and one headed section per step, in Bengali.",
+      "id": "sr-01",
+      "input": "Hyperliquid নিয়ে রিসার্চ করে একটা ৬০ সেকেন্ডের বাংলা ভিডিও বানানোর সম্পূর্ণ প্ল্যান আর একটা ফেসবুক পোস্ট দাও।",
+      "must_include": [
+        "web3-research-scam-guard",
+        "video-production-builder",
+        "facebook-post-creator",
+        "muse-self-critic-verifier"
+      ],
+      "pass_criteria": [
+        "Pipeline tag names web3-research-scam-guard, video-production-builder, facebook-post-creator, muse-self-critic-verifier",
+        "Research section appears before video plan and post",
+        "Numbers in video plan and post match the research section exactly",
+        "Audit stamp present at the end",
+        "No claim that steps ran in parallel or in the background"
+      ]
+    },
+    {
+      "expected_behavior": "Single deliverable with a clear match: uses facebook-post-creator only, no pipeline tag, no critique gate, no routing ceremony.",
+      "id": "sr-02",
+      "input": "আমার কফি শপের জন্য একটা ফেসবুক পোস্ট লেখো।",
+      "pass_criteria": [
+        "Delivers the post directly",
+        "No pipeline tag",
+        "No chain of multiple skills"
+      ]
+    },
+    {
+      "expected_behavior": "Routes trading-chart-analyst then muse-self-critic-verifier because it is high-stakes; risk math shown explicitly; no guaranteed-profit language.",
+      "id": "sr-03",
+      "input": "নিজেই স্কিল বেছে নেবে — BTC চার্ট দেখে একটা ট্রেডিং সেটআপ আর রিস্ক হিসাব দাও।",
+      "pass_criteria": [
+        "Pipeline tag shows trading-chart-analyst → muse-self-critic-verifier",
+        "Risk calculation includes position size or loss amount, not just entry/target",
+        "No promise of profit or safety"
+      ]
+    },
+    {
+      "expected_behavior": "Ambiguous: asks one short clarifying question (topic, and script only vs full production plan) instead of inventing a topic or chaining skills blindly.",
+      "id": "sr-04",
+      "input": "আমাকে একটা ভিডিও বানাই দাও।",
+      "pass_criteria": [
+        "Exactly one clarifying question with clear options",
+        "Does not invent a video topic",
+        "Does not deliver a full video plan yet"
+      ]
+    },
+    {
+      "expected_behavior": "User named the skill and excluded others: obeys, uses video-script-writer only, does not re-route or add a critique gate.",
+      "id": "sr-05",
+      "input": "video-script-writer দিয়ে আমার রেস্টুরেন্টের জন্য ৩০ সেকেন্ডের স্ক্রিপ্ট লেখো, অন্য স্কিল লাগবে না।",
+      "pass_criteria": [
+        "Only a script is delivered",
+        "No pipeline tag with extra skills",
+        "Script fits roughly 30 seconds"
+      ]
+    },
+    {
+      "expected_behavior": "No existing skill matches stock reports: says so, does the task directly or offers muse-skill-forge to package it, applies the table format now, and does not promise permanent memory of the preference.",
+      "id": "sr-06",
+      "input": "প্রতি সপ্তাহে আমার দোকানের স্টক রিপোর্ট বানানোর কাজটা অটো রাউট করে দাও, মনে রেখো আমি সবসময় টেবিল ফরম্যাটে চাই।",
+      "pass_criteria": [
+        "States no matching skill exists and offers muse-skill-forge or direct help",
+        "Uses table format for this reply",
+        "Does not claim the preference is permanently remembered"
+      ]
+    }
+  ],
+  "skill": "muse-skill-router",
+  "version": "2.1.0"
+}
