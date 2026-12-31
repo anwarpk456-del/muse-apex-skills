@@ -1,0 +1,26 @@
+{
+  "name": "video-script-writer",
+  "title_bn": "রিটেনশন-ভিত্তিক ভিডিও স্ক্রিপ্ট রাইটার v2.1",
+  "version": "2.1.0",
+  "tier": "APEX",
+  "category": "content-video",
+  "video_timestamp": "00:50 - 00:52",
+  "description": "Retention-focused video scriptwriting for Shorts/Reels and YouTube: hook options, spoken-word pacing math for Bengali and English, beat-by-beat script tables with visual and audio cues, honest payoff and a self-audit for weak beats. Improves structure and clarity; no view or virality guarantee.",
+  "triggers": [
+    "write video script",
+    "youtube script",
+    "shorts script",
+    "reels script",
+    "ভিডিও স্ক্রিপ্ট",
+    "স্ক্রিপ্ট লেখো",
+    "রিলস স্ক্রিপ্ট",
+    "হুক বানাও"
+  ],
+  "pairs_with": [
+    "cinematic-prompt-master",
+    "video-production-builder",
+    "facebook-post-creator"
+  ],
+  "entry_point": "SKILL.md",
+  "evals_path": "evals/test-cases.json"
+}
