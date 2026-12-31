@@ -1,0 +1,25 @@
+{
+  "name": "facebook-post-creator",
+  "title_bn": "অ্যালগরিদম-অ্যাওয়ার ভাইরাল ফেসবুক কপি ইঞ্জিন v2.1",
+  "version": "2.1.0",
+  "tier": "APEX",
+  "category": "social-media",
+  "video_timestamp": "01:00 - 01:03",
+  "description": "Write ready-to-post Facebook copy in Bengali or English: a first-two-lines hook that earns the See More click, one of six proven post structures, mobile-readable formatting, a visual pairing idea, and an honest first comment. No fake engagement, invented metrics, or misleading claims.",
+  "triggers": [
+    "facebook post",
+    "fb caption",
+    "viral post",
+    "social copy",
+    "ফেসবুক পোস্ট",
+    "ফেসবুকের পোস্ট লেখো",
+    "ক্যাপশন লেখো"
+  ],
+  "pairs_with": [
+    "web3-research-scam-guard",
+    "video-script-writer",
+    "muse-self-critic-verifier"
+  ],
+  "entry_point": "SKILL.md",
+  "evals_path": "evals/test-cases.json"
+}
