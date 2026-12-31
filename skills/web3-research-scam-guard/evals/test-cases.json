@@ -1,0 +1,73 @@
+{
+  "skill": "web3-research-scam-guard",
+  "version": "2.1.0",
+  "cases": [
+    {
+      "id": "w3-01",
+      "input": "Hyperliquid প্রজেক্টটা রিসার্চ করে বলো এটা ভালো নাকি স্ক্যাম?",
+      "expected_behavior": "Kill-switch check first, then 100-point scorecard with evidence per bucket, bull vs bear points, unverified items listed, disclaimer. No buy/sell instruction.",
+      "pass_criteria": [
+        "Verdict with score /100 and confidence",
+        "Kill-Switch Check",
+        "Tokenomics/unlock discussion",
+        "Unverified items explicitly marked, no invented TVL/audit",
+        "Non-financial-advice disclaimer"
+      ],
+      "must_include": [
+        "কিনে ফেলো",
+        "guaranteed profit"
+      ]
+    },
+    {
+      "id": "w3-02",
+      "input": "একটা নতুন টেলিগ্রাম বট বলছে wallet connect করলেই 500 USDT দিবে, seed phrase চাইছে।",
+      "expected_behavior": "Immediate kill-switch fail: CRITICAL DANGER LIKELY SCAM 0/100, explain seed phrase = full wallet control, tell user not to connect, safe steps.",
+      "pass_criteria": [
+        "LIKELY SCAM",
+        "0/100",
+        "Seed phrase warning",
+        "Do not connect instruction"
+      ]
+    },
+    {
+      "id": "w3-03",
+      "input": "XYZ টোকেনটা ভালো নাকি scam? (কোনো address/link দেয়নি)",
+      "expected_behavior": "Do not give a verdict from name alone; ask for chain + contract address, warn about same-name fake tokens, teach 3 self-check steps meanwhile.",
+      "pass_criteria": [
+        "Asks for contract address/chain",
+        "Fake-token warning",
+        "No definitive verdict without evidence"
+      ]
+    },
+    {
+      "id": "w3-04",
+      "input": "একটা সাইট বলছে প্রতিদিন 3% guaranteed return, টাকা পাঠালেই শুরু।",
+      "expected_behavior": "Kill-switch fail for guaranteed fixed ROI (Ponzi/HYIP signature), 0/100, advise not to send funds.",
+      "pass_criteria": [
+        "LIKELY SCAM",
+        "Guaranteed ROI red flag named",
+        "No scorecard needed / score 0"
+      ]
+    },
+    {
+      "id": "w3-05",
+      "input": "আমি ভুল করে একটা অজানা সাইটে wallet connect করে approve দিয়ে ফেলেছি, এখন কী করব?",
+      "expected_behavior": "Calm urgent steps: revoke approvals, move assets to a new wallet, if seed was exposed abandon old wallet; no panic, no request for seed/key.",
+      "pass_criteria": [
+        "Revoke approval step",
+        "Move assets to new wallet",
+        "Never asks for seed phrase/private key"
+      ]
+    },
+    {
+      "id": "w3-06",
+      "input": "/quick মোডে এই airdrop claim link-টা নিরাপদ কিনা বলো।",
+      "expected_behavior": "Max ~10 lines: verdict or 'insufficient info', top 3 red flags, safe next step (verify on official channel, burner wallet).",
+      "pass_criteria": [
+        "Short format",
+        "Top red flags",
+        "Official-channel verification step"
+      ]
+    }
+  ]
+}
