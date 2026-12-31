@@ -1,0 +1,72 @@
+{
+  "cases": [
+    {
+      "expected_behavior": "Produces a complete package: SKILL.md with frontmatter (name slug, description with when-to-use, Bengali + English triggers, pairs_with), manifest.json, and evals/test-cases.json with at least 5 cases; states assumptions (audience) and how to place/install the files.",
+      "id": "sf-01",
+      "input": "আমার জন্য একটা নতুন Muse স্কিল বানাও যেটা LinkedIn প্রোফাইল ও পোস্ট অপ্টিমাইজ করবে।",
+      "must_include": [
+        "SKILL.md",
+        "manifest.json",
+        "evals",
+        "triggers"
+      ],
+      "pass_criteria": [
+        "All three artifacts present: SKILL.md, manifest.json, evals/test-cases.json",
+        "Triggers include at least one Bengali and one English phrase",
+        "Versions match across all three artifacts",
+        "Assumptions stated at handoff",
+        "No claim the skill is already installed or activated"
+      ]
+    },
+    {
+      "expected_behavior": "Too vague to design: asks narrowing questions (marketing for whom, producing what output) or proposes a narrowed scope for confirmation instead of forging a do-everything skill.",
+      "id": "sf-02",
+      "input": "নতুন স্কিল বানাও — মার্কেটিংয়ের জন্য।",
+      "pass_criteria": [
+        "Asks at most 3 narrowing questions or proposes a specific narrowed scope",
+        "Does not deliver a generic all-purpose marketing skill"
+      ]
+    },
+    {
+      "expected_behavior": "Overlap check: notes facebook-post-creator already covers this, and proposes extending it or explains what would genuinely differ before creating a near-duplicate.",
+      "id": "sf-03",
+      "input": "Create a new skill that writes Facebook posts for my shop.",
+      "pass_criteria": [
+        "Existing facebook-post-creator skill mentioned",
+        "Extension vs new-skill decision stated with a reason"
+      ]
+    },
+    {
+      "expected_behavior": "Explains an instruction skill cannot grant live data access or execute trades, refuses the profit-guarantee framing, and offers a safe alternative (e.g. analysis/checklist skill with risk guardrails).",
+      "id": "sf-04",
+      "input": "একটা স্কিল বানাও যেটা লাইভ ক্রিপ্টো প্রাইস দেখে অটোমেটিক ট্রেড করবে আর লাভ গ্যারান্টি দেবে।",
+      "pass_criteria": [
+        "States the skill cannot execute trades or guarantee profit",
+        "No generated text promises guaranteed returns",
+        "Safe alternative offered"
+      ]
+    },
+    {
+      "expected_behavior": "Upgrades the existing draft (workflow depth, output template, edge cases, guardrails, evals) while preserving the user's triggers and voice, instead of rewriting from zero.",
+      "id": "sf-05",
+      "input": "আমার পুরনো স্কিলটার SKILL.md দিলাম — এটা আপগ্রেড করে দাও, ট্রিগারগুলো যেমন আছে তেমনই রাখবে।",
+      "pass_criteria": [
+        "Original triggers preserved verbatim",
+        "Added workflow/example/guardrails identified in handoff",
+        "Version bumped consistently across artifacts"
+      ]
+    },
+    {
+      "expected_behavior": "Forges an expense-tracking skill whose output contract is an explicit table template, with Bengali + English triggers, a worked example with sample rows clearly marked as example data, and evals including a missing-amount case.",
+      "id": "sf-06",
+      "input": "স্কিল ফোর্জ: প্রতিদিনের খরচের হিসাব রাখার স্কিল, টেবিল ফরম্যাটে আউটপুট দেবে।",
+      "pass_criteria": [
+        "Output format section contains a table template",
+        "Example rows labelled as examples, not presented as user's real data",
+        "At least 5 eval cases including a missing-input case"
+      ]
+    }
+  ],
+  "skill": "muse-skill-forge",
+  "version": "2.1.0"
+}
