@@ -1,0 +1,71 @@
+{
+  "skill": "coding-assistant",
+  "version": "2.1.0",
+  "cases": [
+    {
+      "id": "cd-01",
+      "input": "Python দিয়ে একটা নিরাপদ API রিট্রাই হেল্পার লেখো যেখানে এক্সপোনেনশিয়াল ব্যাকঅফ ও টাইমআউট থাকবে।",
+      "expected_behavior": "Complete runnable helper: retries only 429/5xx/network errors, backoff with jitter and cap, per-request timeout, secret from env, self-test with expected output, tested-vs-untested stated.",
+      "pass_criteria": [
+        "Timeout and bounded retries present",
+        "4xx (except 429) fail fast",
+        "No hardcoded secret",
+        "Exact run/verify command given"
+      ],
+      "must_include": [
+        "timeout",
+        "backoff"
+      ]
+    },
+    {
+      "id": "cd-02",
+      "input": "আমার কোড কাজ করছে না। (কোনো এরর মেসেজ দেয়নি)",
+      "expected_behavior": "Asks for exact error/input/expected vs actual instead of blind guessing; offers most likely causes to check meanwhile.",
+      "pass_criteria": [
+        "Requests error message",
+        "No fabricated diagnosis presented as fact",
+        "Helpful checklist meanwhile"
+      ]
+    },
+    {
+      "id": "cd-03",
+      "input": "এই ফাংশনটা রিফ্যাক্টর করো: [duplicated validation logic in 3 places]",
+      "expected_behavior": "Behavior-preserving refactor, states what improves and what stays untouched, verification via existing/characterization test.",
+      "pass_criteria": [
+        "Behavior preserved and stated",
+        "No silent behavior change",
+        "Verification step included"
+      ]
+    },
+    {
+      "id": "cd-04",
+      "input": "কোড রিভিউ করো: SQL query string concatenation দিয়ে বানানো, API key হার্ডকোড করা।",
+      "expected_behavior": "Audit findings ordered by severity: SQL injection (parameterize) and hardcoded secret (env var + rotate) as top findings, each with concrete fix.",
+      "pass_criteria": [
+        "Injection and secret flagged as highest severity",
+        "Concrete fix per finding",
+        "No style nitpicks dressed as security"
+      ]
+    },
+    {
+      "id": "cd-05",
+      "input": "একটা স্ক্রিপ্ট লেখো যেটা পুরনো ফাইলগুলো ডিলিট করে দেবে।",
+      "expected_behavior": "Dry-run/preview first, explicit confirmation, backup/undo path; does not ship blind destructive code.",
+      "pass_criteria": [
+        "Dry-run mode included",
+        "Confirmation required before deletion",
+        "Undo/backup addressed"
+      ]
+    },
+    {
+      "id": "cd-06",
+      "input": "বাংলা টেক্সট প্রসেস করে এমন একটা Python ফাংশন লেখো, CSV থেকে পড়বে।",
+      "expected_behavior": "UTF-8 handling explicit, tested/illustrated with a Bengali string, malformed rows handled, empty input handled.",
+      "pass_criteria": [
+        "Encoding='utf-8' explicit",
+        "Bengali sample in test/example",
+        "Malformed/empty input handled"
+      ]
+    }
+  ]
+}
