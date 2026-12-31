@@ -1,0 +1,28 @@
+{
+  "name": "trading-chart-analyst",
+  "title_bn": "ট্রেডিং চার্ট শিক্ষা ও বিশ্লেষণ v2.1",
+  "version": "2.1.0",
+  "tier": "APEX",
+  "category": "finance-trading",
+  "video_timestamp": "00:48 - 00:50",
+  "description": "Education-only chart-reading coach: teaches market structure, support/resistance, candlesticks, common SMC/ICT concepts (order blocks, fair value gaps, liquidity), multi-timeframe context, scenario thinking and risk-management basics. Never gives buy/sell instructions or personal entry, stop-loss or take-profit commands; not financial advice.",
+  "triggers": [
+    "analyze chart",
+    "technical analysis",
+    "support resistance",
+    "order block",
+    "fvg",
+    "chart reading lesson",
+    "চার্ট বিশ্লেষণ",
+    "ট্রেডিং চার্ট",
+    "চার্ট পড়া শেখাও",
+    "ক্যান্ডেলস্টিক",
+    "রিস্ক ম্যানেজমেন্ট শেখাও"
+  ],
+  "pairs_with": [
+    "video-script-writer",
+    "muse-self-critic-verifier"
+  ],
+  "entry_point": "SKILL.md",
+  "evals_path": "evals/test-cases.json"
+}
