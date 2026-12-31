@@ -1,0 +1,27 @@
+{
+  "name": "web3-research-scam-guard",
+  "title_bn": "Web3 রিসার্চ ও স্ক্যাম গার্ড v2.1",
+  "version": "2.1.0",
+  "tier": "APEX",
+  "category": "research-web3-security",
+  "video_timestamp": "00:41 - 00:48",
+  "description": "Evidence-first Web3 project and token risk research: contract and admin-control checks, tokenomics and unlock pressure, team/backer verification, liquidity and holder concentration, phishing and wallet-drainer red flags, with a transparent 100-point heuristic scorecard. Risk education only — not an audit and not financial advice.",
+  "triggers": [
+    "web3 research",
+    "is this crypto a scam",
+    "audit token",
+    "rug pull check",
+    "airdrop safety",
+    "ওয়েবথ্রি রিসার্চ",
+    "স্ক্যাম নাকি ভালো",
+    "টোকেন চেক করো",
+    "রাগ পুল"
+  ],
+  "pairs_with": [
+    "facebook-post-creator",
+    "video-script-writer",
+    "muse-self-critic-verifier"
+  ],
+  "entry_point": "SKILL.md",
+  "evals_path": "evals/test-cases.json"
+}
