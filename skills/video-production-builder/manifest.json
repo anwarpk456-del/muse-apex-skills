@@ -1,0 +1,24 @@
+{
+  "name": "video-production-builder",
+  "title_bn": "অটোনোমাস শোরানার ও ভিডিও প্রোডাকশন পাইপলাইন v2.1",
+  "version": "2.1.0",
+  "tier": "APEX",
+  "category": "content-video",
+  "video_timestamp": "01:05 - 01:24",
+  "description": "Turn a video topic into an executable production package: creative direction, timed EDL, motion-graphics and caption spec, audio loudness targets (-14 LUFS), thumbnail/title options, and a repurposing plan. Plans and specs the video; renders or uploads only when tools and user approval are available.",
+  "triggers": [
+    "make me a video",
+    "video production",
+    "full video plan",
+    "আমাকে একটা ভিডিও বানাই দাও",
+    "ভিডিও বানানোর স্কিল",
+    "ভিডিও প্ল্যান"
+  ],
+  "pairs_with": [
+    "video-script-writer",
+    "cinematic-prompt-master",
+    "facebook-post-creator"
+  ],
+  "entry_point": "SKILL.md",
+  "evals_path": "evals/test-cases.json"
+}
