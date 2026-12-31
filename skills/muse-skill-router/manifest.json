@@ -1,0 +1,23 @@
+{
+  "category": "meta-orchestration",
+  "description": "Instruction skill that helps Muse choose the right APEX skill (or a short chain of 2–4 skills) for a request, order the steps by dependency, carry verified facts between steps unchanged, and add a self-critique pass for multi-skill or high-stakes work. Use when the user asks Muse to pick skills itself, or when one request clearly spans research, content, and publishing.",
+  "entry_point": "SKILL.md",
+  "evals_path": "evals/test-cases.json",
+  "name": "muse-skill-router",
+  "pairs_with": [
+    "muse-self-critic-verifier",
+    "muse-skill-forge"
+  ],
+  "tier": "META-APEX",
+  "title_bn": "নিউরাল DAG মাস্টার স্কিল রাউটার v2.1",
+  "triggers": [
+    "auto select skill",
+    "skill router",
+    "skill master",
+    "নিজেই স্কিল বেছে নেবে",
+    "স্কিল মাস্টার",
+    "অটো রাউট"
+  ],
+  "version": "2.1.0",
+  "video_timestamp": "01:05 - 01:25"
+}
