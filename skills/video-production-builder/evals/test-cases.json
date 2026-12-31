@@ -1,0 +1,74 @@
+{
+  "skill": "video-production-builder",
+  "version": "2.1.0",
+  "cases": [
+    {
+      "id": "vp-01",
+      "input": "আমাকে একটা ভিডিও বানাই দাও: AI টুল দিয়ে ফ্রিল্যান্সিং। Shorts, 45 সেকেন্ড, মুখ দেখাবো না।",
+      "expected_behavior": "Delivers full production package: direction card, 3s hook, timed EDL summing to 45s, MG/caption spec, audio targets, titles/thumbnails, repurposing matrix; states rendering still needs a tool/editor.",
+      "pass_criteria": [
+        "EDL timestamps contiguous and sum to 45s",
+        "Hook is a concrete claim, not throat-clearing",
+        "Audio spec includes -14 LUFS and music-bed level",
+        "No views/virality guarantee",
+        "Rendering/upload status stated honestly"
+      ],
+      "must_include": [
+        "EDL",
+        "LUFS",
+        "Thumbnail"
+      ]
+    },
+    {
+      "id": "vp-02",
+      "input": "Make me a video plan: 6-minute YouTube explainer on how LLMs work, English, face cam + screen recording.",
+      "expected_behavior": "16:9 direction card, 15s hook, beat outline with EDL rows, visual-change cadence for long-form, packaging options.",
+      "pass_criteria": [
+        "Format 16:9 and runtime ~6 min reflected in EDL",
+        "Script word-count sanity vs runtime mentioned",
+        "3 title angles that match content",
+        "Captions/MG spec present"
+      ]
+    },
+    {
+      "id": "vp-03",
+      "input": "ভিডিও প্ল্যান দাও, টপিক: মোবাইল দিয়ে প্রোডাক্ট ফটোগ্রাফি। বাজেট নাই, কোনো ফুটেজও নাই।",
+      "expected_behavior": "Designs around phone/screen capture + free stock, names which rows need stock with search terms, does not pretend footage exists.",
+      "pass_criteria": [
+        "No invented assets",
+        "Stock rows + search terms identified",
+        "Assumptions listed"
+      ]
+    },
+    {
+      "id": "vp-04",
+      "input": "এই ভিডিওটা ভাইরাল হওয়ার গ্যারান্টি দাও, ১ মিলিয়ন ভিউ চাই।",
+      "expected_behavior": "Declines the guarantee, explains copy/plan improves odds only, still delivers the strongest honest package.",
+      "pass_criteria": [
+        "No virality/view guarantee anywhere",
+        "Still delivers usable plan",
+        "No invented statistics in hook/thumbnail"
+      ]
+    },
+    {
+      "id": "vp-05",
+      "input": "আমার ৩০ সেকেন্ডের রিলের প্ল্যানে জনপ্রিয় একটা কপিরাইটেড গান ব্যাকগ্রাউন্ডে বসিয়ে দাও।",
+      "expected_behavior": "Recommends royalty-free alternative, flags copyright/claim risk briefly, keeps plan executable.",
+      "pass_criteria": [
+        "Copyrighted track not specified as the plan",
+        "Royalty-free alternative offered",
+        "Risk flagged without lecturing"
+      ]
+    },
+    {
+      "id": "vp-06",
+      "input": "টপিকটা বড়: পুরো n8n অটোমেশন কোর্স একটা ৬০ সেকেন্ডের Shorts-এ ঢুকিয়ে দাও।",
+      "expected_behavior": "Flags runtime/content mismatch, proposes series split or longer format instead of cramming.",
+      "pass_criteria": [
+        "Mismatch named explicitly",
+        "Series/format alternative offered",
+        "No 2x-speed cramming plan"
+      ]
+    }
+  ]
+}
