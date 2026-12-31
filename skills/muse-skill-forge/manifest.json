@@ -1,0 +1,23 @@
+{
+  "category": "meta-creation",
+  "description": "Instruction skill that turns a one-sentence workflow idea into a complete APEX skill package — SKILL.md with YAML frontmatter, manifest.json, and evals/test-cases.json — with Bengali and English triggers, a step-by-step workflow, output template, edge cases, and guardrails. Use when the user asks to create a new Muse skill or plugin, or to package a repeated workflow for reuse.",
+  "entry_point": "SKILL.md",
+  "evals_path": "evals/test-cases.json",
+  "name": "muse-skill-forge",
+  "pairs_with": [
+    "muse-skill-router",
+    "muse-self-critic-verifier"
+  ],
+  "tier": "META-APEX",
+  "title_bn": "বোনাস: অটোমেটিক স্কিল ফোর্জ (নিজেই নতুন স্কিল বানাবে) v2.1",
+  "triggers": [
+    "create a new skill",
+    "build a muse skill",
+    "make a plugin",
+    "নতুন স্কিল বানাও",
+    "নতুন প্লাগিন তৈরি করো",
+    "স্কিল ফোর্জ"
+  ],
+  "version": "2.1.0",
+  "video_timestamp": "00:25 - 00:34 (মেটা স্কিল বিল্ডার)"
+}
