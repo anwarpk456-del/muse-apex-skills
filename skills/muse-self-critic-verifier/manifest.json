@@ -1,0 +1,24 @@
+{
+  "category": "meta-quality",
+  "description": "Instruction skill for reviewing a Muse draft before delivery: extract its factual claims, tag each as verified, unverified, or removed, score the draft on a 5-dimension rubric, rewrite the weak parts, and finish with a short audit stamp. Use when the user asks to review, fact-check, or red-team an output, and as the final quality gate for high-stakes or multi-skill work.",
+  "entry_point": "SKILL.md",
+  "evals_path": "evals/test-cases.json",
+  "name": "muse-self-critic-verifier",
+  "pairs_with": [
+    "muse-skill-router"
+  ],
+  "tier": "META-APEX",
+  "title_bn": "বোনাস: রেড-টিম সেল্ফ-ক্রিটিক ও ভেরিফায়ার v2.1",
+  "triggers": [
+    "verify output",
+    "fact check",
+    "red team",
+    "critique",
+    "ভালো রাখবে খারাপ বাদ",
+    "রিভিউ করো",
+    "চেক করো",
+    "ভুল ধরো"
+  ],
+  "version": "2.1.0",
+  "video_timestamp": "00:35 - 00:38 (ভালো রাখবে, খারাপ বাদ)"
+}
